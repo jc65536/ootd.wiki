@@ -18,7 +18,7 @@ This will route you to the new post page, where you'll be prompted to upload a p
 <img width="474" alt="image" src="https://github.com/jc65536/ootd/assets/43794047/4f6b0a5f-69ee-413b-943c-3a0568110118">\
 From here you'll see a few options\
 <img width="460" alt="image" src="https://github.com/jc65536/ootd/assets/43794047/8758c283-ccf4-4232-b895-0680dce2b425">\
-You can blur your face to only show the outfit by clicking on the blur face toggle. You can also click on any part of the image to add a tag. You can also add a caption to your post, perhaps describing where you took the photo, or where your outfit is from, or asking others what they think of the outfit!\
+You can blur your face to only show the outfit by clicking on the blur face toggle. You can also click on any part of the image to add a tag. You can also add a caption to your post, perhaps describing where you took the photo, or where your outfit is from, or asking others what they think of the outfit!
 
 After doing that, click on the camera plus button at the bottom to submit this new post. It will now show up on the feed.
 
