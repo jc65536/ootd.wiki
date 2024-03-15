@@ -20,12 +20,12 @@ From here you'll see a few options\
 <img width="460" alt="image" src="https://github.com/jc65536/ootd/assets/43794047/8758c283-ccf4-4232-b895-0680dce2b425">\
 You can blur your face to only show the outfit by clicking on the blur face toggle. You can also click on any part of the image to add a tag. You can also add a caption to your post, perhaps describing where you took the photo, or where your outfit is from, or asking others what they think of the outfit!\
 
-After doing that, click on the camera plus button at the bottom to submit this new post. It will now show up on the feed. \
+After doing that, click on the camera plus button at the bottom to submit this new post. It will now show up on the feed.
 
 Clicking on the closet icon in the bottom bar will open up your "Wardrobe", which shows all the tags you made and the associated outfit photo.\
-<img width="251" alt="image" src="https://github.com/jc65536/ootd/assets/43794047/b86ce833-6bcb-4166-ace9-095da02a0d34">\
+<img width="251" alt="image" src="https://github.com/jc65536/ootd/assets/43794047/b86ce833-6bcb-4166-ace9-095da02a0d34">
 
 You are also able to update your profile and view other people's profiles! Click on the last icon in the bottom navbar to see your profile, and the gear icon on the top right of the profile page to update your username and icon. For now, my account has the default icon. \
-<img width="495" alt="image" src="https://github.com/jc65536/ootd/assets/43794047/2ccf606d-839a-4c95-86f7-be275f607ff3">\
+<img width="495" alt="image" src="https://github.com/jc65536/ootd/assets/43794047/2ccf606d-839a-4c95-86f7-be275f607ff3">
 
-To see someone else's profile, click on their username / icon in the posts feed.\
+To see someone else's profile, click on their username / icon in the posts feed.
