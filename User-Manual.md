@@ -1,7 +1,7 @@
 Welcome to the ootd wiki!
 
 # How to Install / Deploy OOTD
-Steps to install and deploy can be found in the readme!\
+Steps to install and deploy can be found in the readme!
 # How the application works, how to use the app
 
 OOTD stands for Outfit of the Day. The idea is that it is a social media app in which users will post their outfit of the day and share them with friends and the fashion community!
